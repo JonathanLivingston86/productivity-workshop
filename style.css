@@ -50,7 +50,7 @@ h1{font-size:var(--fs-h1);font-weight:700;letter-spacing:-.035em;line-height:1.0
 h1.hero{font-size:max(52px,11cqw);line-height:.98}
 h2{font-size:var(--fs-h2);font-weight:700;letter-spacing:-.028em;line-height:1.07}
 h3{font-size:var(--fs-p);font-weight:600;letter-spacing:-.01em;line-height:1.2}
-.lead{font-size:var(--fs-p);color:var(--mute);line-height:1.38;max-width:44em}
+.lead{font-size:var(--fs-p);color:var(--mute);line-height:1.3;max-width:44em}
 .lead.big{font-size:max(20px,2.7cqw);color:inherit}
 .lead.ink{color:var(--ink)}
 .dark .lead{color:#a1a1a6}
@@ -101,7 +101,7 @@ body.presenter .panel>.vis{max-height:29cqw;margin:0 auto;width:auto;max-width:1
 
 /* tabella compatta dentro una slide */
 .ktable{width:100%;border-collapse:collapse;font-size:var(--fs-p)}
-.ktable td{padding:.45em 0;vertical-align:baseline}
+.ktable td{padding:.45em 0;vertical-align:baseline;line-height:1.3}
 .ktable tr+tr td{border-top:1px solid var(--line)}
 .ktable td:first-child{font-weight:700;width:30%;white-space:nowrap;padding-right:1em}
 .ktable td+td{font-size:var(--fs-s);color:var(--ink)}
@@ -140,7 +140,7 @@ body.handout [data-tabpanel][hidden]{display:block}
 .io{display:grid;grid-template-columns:1fr auto 1fr;gap:max(14px,2.4cqw);align-items:center}
 .iocol{display:grid;gap:max(7px,.9cqw)}
 .iocol h3,.who h3{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:var(--fs-xs)}
-.item{display:flex;align-items:center;gap:.8em;background:var(--gray);border-radius:max(10px,1.2cqw);padding:.55em 1em;font-size:max(14px,1.65cqw);font-weight:600}
+.item{display:flex;align-items:center;gap:.8em;line-height:1.3;background:var(--gray);border-radius:max(10px,1.2cqw);padding:.55em 1em;font-size:max(14px,1.65cqw);font-weight:600}
 .gray .item{background:#fff}
 .item svg{width:2.3em;height:2.3em;flex:none;color:var(--blue)}
 .item span small{display:block;font-weight:400;font-size:.78em;color:var(--mute);margin-top:.1em}
@@ -292,8 +292,8 @@ body.handout .hint{display:none}
 .crono h3{display:flex;align-items:center;gap:.5em}
 .crono h3 svg{width:1.5em;height:1.5em;color:var(--blue-d)}
 .crono .tempo{font-family:var(--mono);font-size:max(36px,6cqw);font-weight:600;letter-spacing:-.03em;line-height:1;color:#f5f5f7}
-.compito{background:#1c1c1e;border-left:3px solid var(--blue-d);border-radius:max(8px,1cqw);padding:.8em 1.1em;font-size:var(--fs-p);line-height:1.4;color:#f5f5f7}
-.prova{width:100%;box-sizing:border-box;background:#1c1c1e;color:#f5f5f7;border:1px solid #3a3a3c;border-radius:max(8px,1cqw);padding:.7em 1.1em;font:inherit;font-size:var(--fs-p);line-height:1.4;resize:none}
+.compito{background:#1c1c1e;border-left:3px solid var(--blue-d);border-radius:max(8px,1cqw);padding:.8em 1.1em;font-size:var(--fs-p);line-height:1.3;color:#f5f5f7}
+.prova{width:100%;box-sizing:border-box;background:#1c1c1e;color:#f5f5f7;border:1px solid #3a3a3c;border-radius:max(8px,1cqw);padding:.7em 1.1em;font:inherit;font-size:var(--fs-p);line-height:1.3;resize:none}
 .prova:focus{outline:none;border-color:var(--blue-d)}
 .prova::placeholder{color:#8e8e93}
 @media print{.prova{display:none}}
@@ -386,3 +386,19 @@ h3.mini{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:upp
 @container (max-width:640px){.whorow:has(.sticker),.cols3:has(.sticker){row-gap:max(22px,4cqw)}}
 .in:has(>.logo-fuori){clip-path:inset(0)}
 .vign,.vignette{position:relative;z-index:1}
+
+/* albero del fascicolo (sezione Il cervello) */
+.albero{display:block;width:100%;max-height:36cqw;margin:max(6px,1.2cqw) auto 0;overflow:visible}
+.albero text{font-family:var(--sans);text-anchor:middle;fill:var(--ink)}
+.albero .ag circle{fill:#fff;stroke:var(--line);stroke-width:2}
+.albero .ag text{font-size:17px;font-weight:600;fill:var(--mute)}
+.albero .ramo{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round}
+.albero .ramo.trat{stroke-dasharray:5 6}
+.albero .radice{fill:var(--blue)}
+.albero .cart{fill:var(--gray);stroke:var(--line);stroke-width:1.5}
+.albero .mem{fill:#fff;stroke:var(--blue);stroke-width:2;stroke-dasharray:6 5}
+.albero .t1{font-size:30px;font-weight:700}
+.albero .t2{font-size:21px;font-weight:700}
+.albero .t3{font-size:16.5px;fill:var(--mute)}
+.albero .inv{fill:#fff}
+.albero .mono{font-family:var(--mono);font-size:19px;font-weight:700;fill:var(--blue)}

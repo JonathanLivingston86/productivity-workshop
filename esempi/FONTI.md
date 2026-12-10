@@ -1,6 +1,6 @@
 # Cartelle di prova: fonti
 
-Le due cartelle servono all'esercizio della sezione 10 (rinominare e riordinare file con un agente).
+Le due cartelle servono alla sezione 10 (File e immagini): i documenti per la storia dell'immobile e per il riordino, le immagini per il riordino. I documenti descrivono un solo appartamento inventato, Via dei Tigli 8, con qualche incongruenza da scoprire.
 
 ## Documenti di prova
 
