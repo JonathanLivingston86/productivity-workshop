@@ -387,13 +387,13 @@ h3.mini{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:upp
 .in:has(>.logo-fuori){clip-path:inset(0)}
 .vign,.vignette{position:relative;z-index:1}
 
-/* albero del fascicolo (sezione Il cervello) */
-.albero{display:block;width:100%;max-height:36cqw;margin:max(6px,1.2cqw) auto 0;overflow:visible}
+/* albero del fascicolo (sezione Il cervello): si disegna a ogni passaggio */
+.albero{display:block;width:100%;max-height:33cqw;margin:max(4px,.8cqw) auto 0;overflow:visible}
 .albero text{font-family:var(--sans);text-anchor:middle;fill:var(--ink)}
 .albero .ag circle{fill:#fff;stroke:var(--line);stroke-width:2}
 .albero .ag text{font-size:17px;font-weight:600;fill:var(--mute)}
-.albero .ramo{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round}
-.albero .ramo.trat{stroke-dasharray:5 6}
+.albero .ag text.path{font-family:var(--mono);font-size:15px;font-weight:600;fill:var(--blue)}
+.albero .ramo{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s ease}
 .albero .radice{fill:var(--blue)}
 .albero .cart{fill:var(--gray);stroke:var(--line);stroke-width:1.5}
 .albero .mem{fill:#fff;stroke:var(--blue);stroke-width:2;stroke-dasharray:6 5}
@@ -402,3 +402,27 @@ h3.mini{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:upp
 .albero .t3{font-size:16.5px;fill:var(--mute)}
 .albero .inv{fill:#fff}
 .albero .mono{font-family:var(--mono);font-size:19px;font-weight:700;fill:var(--blue)}
+.albero [data-step]:not(.on){opacity:1;transform:none}
+.albero .nodo{transform-box:fill-box;transform-origin:50% 0;transform:scale(.4,0);transition:transform .55s cubic-bezier(.2,.9,.25,1.15) .45s}
+.albero .nodo text{opacity:0;transition:opacity .35s ease .85s}
+.albero .on .ramo,body.handout .albero .ramo{stroke-dashoffset:0}
+.albero .on .nodo,body.handout .albero .nodo{transform:none}
+.albero .on .nodo text,body.handout .albero .nodo text{opacity:1}
+
+/* comparsa disegnata: il blocco si scopre da sinistra invece di sfumare */
+.disegna [data-step]{transition:clip-path .6s cubic-bezier(.3,.7,.2,1),opacity .2s}
+.disegna [data-step]:not(.on){opacity:1;transform:none;clip-path:inset(0 100% 0 0)}
+.disegna [data-step].on,body.handout .disegna [data-step]{clip-path:inset(0 0 0 0)}
+
+/* catena di tre passaggi (meta e reverse prompting) */
+.catena{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:max(8px,1.1cqw);align-items:stretch;margin-top:max(6px,1.3cqw)}
+.anello{background:var(--gray);border-radius:max(12px,1.6cqw);padding:max(12px,1.6cqw);display:grid;gap:.5em;align-content:start}
+.anello svg{width:max(28px,3.2cqw);height:auto;color:var(--blue)}
+.anello h3{font-size:max(16px,1.9cqw)}
+.anello .q{font-size:var(--fs-s);line-height:1.4}
+.anello .codice{font-family:var(--mono);font-size:var(--fs-xs);line-height:1.45;color:var(--ink);background:#fff;border-radius:max(8px,1cqw);padding:.7em .8em}
+.chip{justify-self:start;font-size:var(--fs-xs);font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--blue);border-radius:99px;padding:.25em .8em}
+.chip.neutro{background:var(--ink)}
+.freccia{display:grid;place-items:center;color:var(--blue)}
+.freccia svg{width:max(24px,3cqw)}
+@container (max-width:640px){.catena{grid-template-columns:1fr}.freccia svg{transform:rotate(90deg)}}

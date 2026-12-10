@@ -17,7 +17,7 @@
 - `index.html`: slide. `data-po` = solo presentatore; `data-steps` e `data-step` = passaggi.
 - `deck.js`: motore (non modificare). `moduli/flusso.js`: flussi. `moduli/conto.js`: conto delle ore. `moduli/gara.js`: gara tastiera contro voce, con il campo `[data-prova]` dove si scrive o si detta.
 - `style.css`: stile comune; gli stili su misura sono in fondo.
-- `assets/loghi/`: loghi SVG dei prodotti citati (Simple Icons CC0, Wispr Flow dal sito ufficiale).
+- `assets/loghi/`: loghi SVG dei prodotti citati, versioni attuali: Google da gstatic.com (2026), Codex, Antigravity e Gemini da LobeHub Icons (MIT), Chrome, Zoom, WhatsApp e Perplexity da gilbarbara/logos (CC0), gli altri da Simple Icons (CC0), Wispr Flow dal sito ufficiale.
 - `esempi/`: zip delle due cartelle di prova scaricabili dalla slide dei file, con `FONTI.md`.
 - `kit-presentatore/`: scaletta con tempi, controlli prima dell'aula e cartelle di prova scompattate per la demo, escluso da Git.
 - Fondi: nero = slide filtro e soglie, bianco = spiegazione, grigio = prompt e pratica.
