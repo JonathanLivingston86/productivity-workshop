@@ -61,6 +61,7 @@ function draw(el, cfg) {
     }
     const attrs = { d, fill: 'none', stroke: a.dashed ? '#c4521f' : '#6e6e73', 'stroke-width': 2, 'marker-end': `url(#${el.id}${a.dashed ? 'fad' : 'fa'})` };
     if (a.dashed) attrs['stroke-dasharray'] = '7 6';
+    else { attrs.pathLength = 1; attrs.class = 'traccia'; } // linea che si traccia al suo passaggio
     if (a.step) attrs['data-step'] = a.step;
     svg('path', attrs, el);
     if (a.label && a.dashed) {

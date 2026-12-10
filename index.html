@@ -136,7 +136,7 @@
 </section>
 
 <!-- ============ 02 META PROMPTING ============ -->
-<section class="slide disegna" data-title="Meta prompting" data-steps="3">
+<section class="slide" data-title="Meta prompting" data-steps="3">
   <div class="in dense">
     <p class="eyebrow">02 Meta prompting</p>
     <h2>L'AI ti intervista, poi scrive il prompt.</h2>
@@ -491,13 +491,13 @@ Escludi i bandi scaduti e quelli senza link ufficiale. Ordina per scadenza, dall
   <div class="in">
     <p class="eyebrow">09 Il cervello</p>
     <h2>Un fascicolo a tre piani.</h2>
-    <p class="lead ink stepcap"><span>Quattro agenti fanno la stessa cosa: prima di rispondere leggono alcuni file di testo.</span><span>Chi sei: il tuo lavoro e come vuoi le risposte. Lo scrivi una volta, vale ovunque.</span><span>AGENTS.md: le regole di una cartella. Si somma al Chi sei, quindi non farli contraddire.</span><span>Memoria: ciò che l'agente impara lavorando con te. La scrive lui, rileggila ogni mese.</span></p>
-    <svg class="albero" viewBox="0 0 1000 486" role="img" aria-label="In alto quattro agenti: Claude Code, Codex, OpenCode, Antigravity, ognuno con il nome del suo file Chi sei. Il Chi sei vale in ogni cartella. Sotto, ogni cartella ha il suo AGENTS.md con le regole di quel lavoro. In fondo, la memoria che l'agente scrive da solo.">
+    <p class="lead ink stepcap"><span>Quattro agenti fanno la stessa cosa: prima di rispondere leggono alcuni file di testo.</span><span>Chi sei: il tuo lavoro e come vuoi le risposte. Vale ovunque. Nell'app Claude è in Personal instructions.</span><span>AGENTS.md: le regole di una cartella. Si somma al Chi sei, quindi non farli contraddire.</span><span>Memoria: ciò che l'agente impara lavorando con te. La scrive lui, rileggila ogni mese.</span></p>
+    <svg class="albero" viewBox="0 0 1000 486" role="img" aria-label="In alto quattro agenti: Claude Code, Codex, OpenCode, Antigravity, ognuno con il nome del suo file Chi sei: CLAUDE.md per Claude Code, AGENTS.md per gli altri. Il Chi sei vale in ogni cartella. Sotto, ogni cartella ha il suo AGENTS.md con le regole di quel lavoro. In fondo, la memoria che l'agente scrive da solo.">
       <g class="ag">
-        <circle cx="140" cy="38" r="32"/><image href="assets/loghi/claudecode.svg" x="120" y="18" width="40" height="40"/><text x="140" y="94">Claude Code</text><text class="path" x="140" y="116">~/.claude/CLAUDE.md</text>
-        <circle cx="380" cy="38" r="32"/><image href="assets/loghi/codex.svg" x="360" y="18" width="40" height="40"/><text x="380" y="94">Codex</text><text class="path" x="380" y="116">~/.codex/AGENTS.md</text>
-        <circle cx="620" cy="38" r="32"/><image href="assets/loghi/opencode.svg" x="602" y="20" width="36" height="36"/><text x="620" y="94">OpenCode</text><text class="path" x="620" y="116">~/.config/opencode/AGENTS.md</text>
-        <circle cx="860" cy="38" r="32"/><image href="assets/loghi/antigravity.svg" x="840" y="18" width="40" height="40"/><text x="860" y="94">Antigravity</text><text class="path" x="860" y="116">~/.gemini/AGENTS.md</text>
+        <circle cx="140" cy="38" r="32"/><image href="assets/loghi/claudecode.svg" x="120" y="18" width="40" height="40"/><text x="140" y="94">Claude Code</text><text class="path" x="140" y="116">CLAUDE.md</text>
+        <circle cx="380" cy="38" r="32"/><image href="assets/loghi/codex.svg" x="360" y="18" width="40" height="40"/><text x="380" y="94">Codex</text><text class="path" x="380" y="116">AGENTS.md</text>
+        <circle cx="620" cy="38" r="32"/><image href="assets/loghi/opencode.svg" x="602" y="20" width="36" height="36"/><text x="620" y="94">OpenCode</text><text class="path" x="620" y="116">AGENTS.md</text>
+        <circle cx="860" cy="38" r="32"/><image href="assets/loghi/antigravity.svg" x="840" y="18" width="40" height="40"/><text x="860" y="94">Antigravity</text><text class="path" x="860" y="116">AGENTS.md</text>
       </g>
       <g data-step="1">
         <path class="ramo" pathLength="1" d="M140 128C140 160 420 150 460 176"/>
@@ -558,19 +558,19 @@ Mostrami i due testi e aspetta il mio OK prima di salvarli.</pre><button class="
 </section>
 
 <!-- ============ 10 FILE E IMMAGINI ============ -->
-<section class="slide disegna" data-title="Prima di dargli una cartella" data-steps="5">
+<section class="slide" data-title="Prima di dargli una cartella" data-steps="1">
   <div class="in">
     <p class="eyebrow">10 File e immagini</p>
     <h2>Prima di dargli una cartella.</h2>
     <div class="cols2 wide-r mt">
       <ol class="rules">
         <li>Lavora su una copia della cartella.</li>
-        <li data-step="1">Chiedi il piano prima di qualsiasi modifica.</li>
-        <li data-step="2">Le prime volte approva un passo alla volta.</li>
-        <li data-step="3">Niente cancellazioni: i dubbi vanno in "Da controllare".</li>
-        <li data-step="4">Comincia con 20 file, poi allarga.</li>
+        <li>Chiedi il piano prima di qualsiasi modifica.</li>
+        <li>Le prime volte approva un passo alla volta.</li>
+        <li>Niente cancellazioni: i dubbi vanno in "Da controllare".</li>
+        <li>Comincia con 20 file, poi allarga.</li>
       </ol>
-      <div class="panel" data-step="5" style="padding:max(14px,2cqw)">
+      <div class="panel" data-step="1" style="padding:max(14px,2cqw)">
         <h3 class="mini">Tre cartelle per cominciare</h3>
         <table class="ktable">
           <tr><td>Download</td><td>Preventivi, fatture e schede tecniche, rinominati e divisi per tipo.</td></tr>
