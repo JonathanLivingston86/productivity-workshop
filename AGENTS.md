@@ -10,12 +10,13 @@
 ## Regole di scrittura
 
 - Segui `references/02-scrittura.md` della Skill `slide-workshop-ai`: frasi corte, del tu, niente trattino lungo, fatto più caso più azione, dettagli nel blocco `.extra`.
+- Deck neutrale rispetto agli agenti: una funzione o un pulsante di un prodotto si cita per tutti quelli in slide o per nessuno.
 - Strumenti presentati come esempi di categoria, mai sponsorizzati. Piani, prezzi e disponibilità vanno nella dispensa con l'invito a controllare la pagina ufficiale.
 
 ## Mappa
 
 - `index.html`: slide. `data-po` = solo presentatore; `data-steps` e `data-step` = passaggi.
-- `deck.js`: motore (non modificare). `moduli/flusso.js`: flussi. `moduli/conto.js`: conto delle ore. `moduli/gara.js`: gara tastiera contro voce, con il campo `[data-prova]` dove si scrive o si detta.
+- `deck.js`: motore (non modificare). `moduli/flusso.js`: flussi (linee che si tracciano, punta della freccia a parte). `moduli/conto.js`: conto delle ore. `moduli/gara.js`: gara tastiera contro voce, con il campo `[data-prova]` dove si scrive o si detta.
 - `style.css`: stile comune; gli stili su misura sono in fondo.
 - `assets/loghi/`: loghi SVG dei prodotti citati, versioni attuali: Google da gstatic.com (2026), Codex, Antigravity e Gemini da LobeHub Icons (MIT), Chrome, Zoom, WhatsApp e Perplexity da gilbarbara/logos (CC0), gli altri da Simple Icons (CC0), Wispr Flow dal sito ufficiale.
 - `esempi/`: zip delle due cartelle di prova scaricabili dalla slide dei file, con `FONTI.md`.

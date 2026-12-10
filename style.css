@@ -113,19 +113,18 @@ body.presenter .panel>.vis{max-height:29cqw;margin:0 auto;width:auto;max-width:1
 .dark .linkslide .url{color:var(--blue-d)}
 
 /* ---------- passaggi (data-step, data-until) ---------- */
-/* comparsa disegnata: i blocchi si scoprono da sinistra, negli schemi SVG le linee si tracciano e i riquadri crescono */
-[data-step]{transition:clip-path .65s cubic-bezier(.3,.7,.2,1)}
-[data-step]:not(.on){clip-path:inset(-80px 100% -80px -80px);pointer-events:none}
-[data-step].on{clip-path:inset(-80px)}
-svg [data-step]{clip-path:none!important}
+/* comparse: i blocchi di testo sfumano; negli schemi SVG le linee si tracciano, i riquadri crescono e la punta della freccia arriva a linea finita */
+[data-step]{transition:opacity .55s ease,transform .55s ease}
+[data-step]:not(.on){opacity:0;transform:translateY(max(8px,1cqw));pointer-events:none}
+svg [data-step]:not(.on){transform:none}
 svg:not(.albero) g[data-step]{transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.2,.9,.25,1.15),opacity .25s}
 svg:not(.albero) g[data-step]:not(.on){transform:scale(.3,0);opacity:0}
 svg:not(.albero) path[data-step]{transition:stroke-dashoffset .6s ease,opacity .1s}
 svg:not(.albero) path.traccia{stroke-dasharray:1}
 svg:not(.albero) path[data-step]:not(.on){stroke-dashoffset:1;opacity:0}
+svg:not(.albero) path.punta[data-step]{transition:opacity .2s ease .55s}
 svg:not(.albero) text[data-step]{transition:opacity .3s ease .4s}
 svg:not(.albero) text[data-step]:not(.on){opacity:0}
-body.handout [data-step]{clip-path:none}
 body.handout svg [data-step]{transform:none;opacity:1;stroke-dashoffset:0}
 .off{opacity:0!important;pointer-events:none}
 [data-until]{transition:opacity .55s ease}

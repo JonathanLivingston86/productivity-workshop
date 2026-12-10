@@ -61,9 +61,14 @@ function draw(el, cfg) {
     }
     const attrs = { d, fill: 'none', stroke: a.dashed ? '#c4521f' : '#6e6e73', 'stroke-width': 2, 'marker-end': `url(#${el.id}${a.dashed ? 'fad' : 'fa'})` };
     if (a.dashed) attrs['stroke-dasharray'] = '7 6';
-    else { attrs.pathLength = 1; attrs.class = 'traccia'; } // linea che si traccia al suo passaggio
+    else { attrs.pathLength = 1; attrs.class = 'traccia'; delete attrs['marker-end']; } // linea che si traccia al suo passaggio
     if (a.step) attrs['data-step'] = a.step;
     svg('path', attrs, el);
+    if (!a.dashed) { // la punta è un tracciato a parte, invisibile, che compare quando la linea è finita
+      const tip = { d, fill: 'none', stroke: 'none', class: 'punta', 'marker-end': `url(#${el.id}fa)` };
+      if (a.step) tip['data-step'] = a.step;
+      svg('path', tip, el);
+    }
     if (a.label && a.dashed) {
       const t = svg('text', { x: (p.x + p.w / 2 + q.x + q.w / 2) / 2, y: loopY + 22, 'text-anchor': 'middle', style: 'font-size:16px;font-weight:600;fill:#c4521f' }, el);
       if (a.step) t.setAttribute('data-step', a.step);
