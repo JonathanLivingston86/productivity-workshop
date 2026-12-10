@@ -590,3 +590,20 @@ h3.mini{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:upp
 .fasce figure:nth-child(3) img{object-position:50% 35%}
 .mappa .ledp{fill:#5ac8fa}
 .mappa .anello-pc{stroke:var(--blue)}
+.mappa .paesi{fill:#e3e5ea;stroke:#fff;stroke-width:1.1;stroke-linejoin:round}
+.mappa .italia{fill:#cfe0f7;stroke:#fff;stroke-width:1.1}
+.fasce .modello{display:flex;align-items:center;gap:.45em;font-size:var(--fs-s);font-weight:700;color:var(--ink)}
+.fasce .modello img{width:1.3em;height:1.3em;aspect-ratio:auto;object-fit:contain}
+.fasce .modello small{font-weight:400;color:var(--mute)}
+.fasce figure>img{object-fit:cover}
+.mappa .paesi{fill:#d2d2d7;stroke-width:.75}
+.mappa .italia{fill:#8fb8ee;stroke-width:.75}
+.mappa .punto{fill:var(--blue);stroke:#fff;stroke-width:3}
+.mappa .stelo{stroke:var(--blue);stroke-width:2;fill:none}
+.fasce figcaption h3{font-weight:600}
+.fasce figure:nth-child(1) img{object-position:50% 87%}
+.fasce figure:nth-child(3) img{object-position:50% 50%}
+.schema.mappa{overflow:hidden}
+.schema.mappa{border-radius:max(10px,1.4cqw);background:#e6eef8}
+.mappa .paesi{fill:#fbfbfd;stroke:#d2d6dc;stroke-width:.7}
+.mappa .italia{fill:#cfe0f7;stroke:#8fb8ee;stroke-width:.9}
