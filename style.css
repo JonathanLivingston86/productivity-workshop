@@ -607,3 +607,4 @@ h3.mini{color:var(--mute);font-weight:600;letter-spacing:.1em;text-transform:upp
 .schema.mappa{border-radius:max(10px,1.4cqw);background:#e6eef8}
 .mappa .paesi{fill:#fbfbfd;stroke:#d2d6dc;stroke-width:.7}
 .mappa .italia{fill:#cfe0f7;stroke:#8fb8ee;stroke-width:.9}
+.fasce figure:nth-child(1) img{object-position:50% 50%}

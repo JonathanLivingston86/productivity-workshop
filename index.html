@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Productivity | Workshop</title>
 <meta name="description" content="Slide e prompt del workshop Productivity: dettatura, prompt, scrittura, ricerca, agenti, file e browser con l'AI.">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body class="presenter">
 
@@ -598,7 +598,7 @@ Mostrami i due testi e aspetta il mio OK prima di salvarli.</pre><button class="
       <li>In ogni card il modello aperto più noto che ci gira: Gemma 4 di Google, gpt-oss di OpenAI, Qwen 4 di Alibaba. Modelli che ci stanno, dalla libreria di Ollama al 10 dicembre 2026: con 16 GB Qwen 3.5 9B (7 GB) o Gemma 4 12B (8 GB); con 32 GB gpt-oss 20B (14 GB), Gemma 4 26B (19 GB), Qwen 3.5 27B (20 GB); con 64 GB Qwen 4 35B (37 GB) o Gemma 4 31B (20 GB). B = miliardi di parametri: più sono, più il modello è capace e pesante. Fonti: <a href="https://ollama.com/library/qwen3.5">Qwen 3.5</a>, <a href="https://ollama.com/library/gemma4">Gemma 4</a>, <a href="https://ollama.com/library/gpt-oss">gpt-oss</a>, <a href="https://ollama.com/library/qwen4">Qwen 4</a>.</li>
       <li>Sui Mac con chip Apple la memoria è unica: il modello ne usa gran parte, il resto serve al sistema. Nei mini PC come quello in foto la grafica è dentro il processore e usa la memoria del computer, di solito circa la metà. Sui PC con scheda video conta soprattutto la memoria della scheda: se il modello non ci sta, Ollama lo divide con la memoria normale e tutto rallenta (<a href="https://docs.ollama.com/faq">FAQ di Ollama</a>). Le schede video per il pubblico arrivano a 32 GB; per 64 GB su PC servono schede professionali o processori con memoria unica come AMD Ryzen AI Max.</li>
       <li>Prezzi indicativi al 10 dicembre 2026: portatili Windows con 16 GB da circa 650 €, MacBook Air con 16 GB 1.449 €; mini PC GEEKOM IT15 con 32 GB, listino 1.849 €, spesso in offerta tra 1.169 e 1.399 € (<a href="https://www.geekom.it/geekom-it15-mini-pc/">geekom.it</a>), Mac mini con 32 GB 2.069 €; Mac Studio con 64 GB 4.479 €, Mac mini con 64 GB 3.679 €, Framework Desktop con 64 GB da 2.239 € (<a href="https://www.apple.com/it/shop/buy-mac">Apple Store</a>, <a href="https://frame.work/it/en/products/desktop-diy-amd-aimax300/configuration/new">Framework</a>). Controlla sempre il prezzo del giorno.</li>
-      <li>Foto da Wikimedia Commons, ritagliate: <a href="https://commons.wikimedia.org/wiki/File:HP_OmniBook_X.jpg">HP OmniBook X</a>, Booredatwork.com, CC BY 3.0; mini PC GEEKOM IT15, foto del produttore; <a href="https://commons.wikimedia.org/wiki/File:Mac_Studio_(2022)_front.jpg">Mac Studio (2022)</a>, Yasu, CC BY-SA 3.0. Sono esempi della fascia, non consigli d'acquisto.</li>
+      <li>Foto da Wikimedia Commons, ritagliate: portatile HP OmniBook, foto di prodotto; mini PC GEEKOM IT15, foto del produttore; <a href="https://commons.wikimedia.org/wiki/File:Mac_Studio_(2022)_front.jpg">Mac Studio (2022)</a>, Yasu, CC BY-SA 3.0. Sono esempi della fascia, non consigli d'acquisto.</li>
     </ul>
   </div>
 </section>
@@ -823,8 +823,8 @@ Non aggiungere niente al carrello, non fare login, non comprare.</pre><button cl
   <div class="in dense">
     <p class="eyebrow">13 Le mani <span class="en">MCP</span></p>
     <h2>Il controller per gli altri programmi.</h2>
-    <p class="lead ink stepcap"><span>L'agente è il giocatore. Il gioco è il programma che vuoi comandare. In mezzo c'è il controller.</span><span>Lo colleghi ai programmi che ti servono: il Calendario, SketchUp, Gmail.</span><span>I tasti sono i comandi che quel programma mette a disposizione. Se un tasto manca, l'agente quella cosa non la può fare.</span><span>Molti controller li fa chi produce il programma. Lo stesso controller di solito funziona con ogni agente che supporta MCP.</span></p>
-    <svg class="schema" viewBox="0 0 1000 410" role="img" aria-label="L'agente tiene un controller da videogioco, l'MCP. Il controller è collegato a tre programmi: il Calendario per gli appuntamenti, SketchUp per i progetti, Gmail per la posta. I tasti sono i comandi che ogni programma offre. Alcuni controller sono già pronti, altri li costruisci tu con l'agente.">
+    <p class="lead ink stepcap"><span>L'agente è il giocatore. Il gioco è il programma che vuoi comandare. In mezzo c'è il controller.</span><span>Lo colleghi ai programmi che ti servono: il Calendario, Gmail, SketchUp.</span><span>I tasti sono i comandi che quel programma mette a disposizione. Se un tasto manca, l'agente quella cosa non la può fare.</span><span>Molti controller li fa chi produce il programma. Lo stesso controller di solito funziona con ogni agente che supporta MCP.</span></p>
+    <svg class="schema" viewBox="0 0 1000 410" role="img" aria-label="L'agente tiene un controller da videogioco, l'MCP. Il controller è collegato a tre programmi: il Calendario per gli appuntamenti, Gmail per la posta, SketchUp per i progetti. I tasti sono i comandi che ogni programma offre. Alcuni controller sono già pronti, altri li costruisci tu con l'agente.">
       <circle class="agente" cx="96" cy="200" r="54"/><text class="t2" x="96" y="207">Agente</text>
       <path class="filo" d="M150 200H222"/>
       <path class="pad grande" d="M290 140H510C540 140 560 160 565 185L585 275C592 305 560 322 538 300L500 262H300L262 300C240 322 208 305 215 275L235 185C240 160 260 140 290 140Z"/>
@@ -836,12 +836,12 @@ Non aggiungere niente al carrello, non fare login, non comprare.</pre><button cl
       <path class="traccia filo" data-step="1" pathLength="1" d="M578 256C650 256 660 322 728 322"/>
       <g data-step="1">
         <rect class="schermo" x="728" y="36" width="262" height="92" rx="12"/><image href="assets/loghi/calendar.svg" x="748" y="58" width="48" height="48"/><text class="t2 sx" x="812" y="76">Calendario</text>
-        <rect class="schermo" x="728" y="156" width="262" height="92" rx="12"/><image href="assets/loghi/sketchup.svg" x="748" y="178" width="48" height="48"/><text class="t2 sx" x="812" y="196">SketchUp</text>
-        <rect class="schermo" x="728" y="276" width="262" height="92" rx="12"/><image href="assets/loghi/gmail.svg" x="748" y="298" width="48" height="48"/><text class="t2 sx" x="812" y="316">Gmail</text>
+        <rect class="schermo" x="728" y="156" width="262" height="92" rx="12"/>
+        <rect class="schermo" x="728" y="276" width="262" height="92" rx="12"/><image href="assets/loghi/gmail.svg" x="748" y="178" width="48" height="48"/><text class="t2 sx" x="812" y="196">Gmail</text><image href="assets/loghi/sketchup.svg" x="748" y="298" width="48" height="48"/><text class="t2 sx" x="812" y="316">SketchUp</text>
       </g>
       <text class="mono sx" x="812" y="104" data-step="2">leggi, crea</text>
-      <text class="mono sx" x="812" y="224" data-step="2">disegna, misura</text>
-      <text class="mono sx" x="812" y="344" data-step="2">leggi, scrivi</text>
+      <text class="mono sx" x="812" y="344" data-step="2">disegna, misura</text>
+      <text class="mono sx" x="812" y="224" data-step="2">leggi, scrivi</text>
       <g data-step="3"><rect class="pill" x="210" y="344" width="390" height="44" rx="22"/><text class="t3 b blu" x="405" y="372">Non c'è? Lo costruisci con l'agente.</text></g>
     </svg>
     <p class="small ink">Ogni controller collegato occupa un po' di scrivania. Se passa da internet, i tuoi dati arrivano anche a quel servizio.</p>
