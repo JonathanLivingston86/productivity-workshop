@@ -20,6 +20,7 @@
 - `style.css`: stile comune; gli stili su misura sono in fondo (gli schemi disegnati delle sezioni 10 e 13 usano la classe `.schema`).
 - In fondo, dopo "Grazie", due slide extra solo per la dispensa (spunto WhatsApp e Bonus): in aula ci si ferma a "Grazie".
 - `assets/loghi/`: loghi SVG dei prodotti citati, versioni attuali: Google da gstatic.com (2026), Codex, Antigravity e Gemini da LobeHub Icons (MIT), Chrome, Zoom, WhatsApp e Perplexity da gilbarbara/logos (CC0), gli altri da Simple Icons (CC0), Wispr Flow dal sito ufficiale; Ollama, Blender e SketchUp da Simple Icons (CC0), LM Studio, Qwen e Gemma da LobeHub Icons (MIT).
+- `assets/foto/`: foto dei computer della slide 25 da Wikimedia Commons (CC BY, CC BY-SA), crediti nel blocco `.extra` della slide; `assets/loghi/calendar.svg` da gstatic.com (2026).
 - `esempi/`: zip delle due cartelle di prova scaricabili dalla slide dei file, con `FONTI.md`.
 - `kit-presentatore/`: scaletta con tempi, controlli prima dell'aula e cartelle di prova scompattate per la demo, escluso da Git.
 - Fondi: nero = slide filtro e soglie, bianco = spiegazione, grigio = prompt e pratica.
