@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Productivity | Workshop</title>
 <meta name="description" content="Slide e prompt del workshop Productivity: dettatura, prompt, scrittura, ricerca, agenti, file e browser con l'AI.">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="presenter">
 
@@ -242,35 +242,6 @@ Riporta nomi, numeri e date esattamente come li ho detti, senza aggiungere infor
         <div class="panel sticker"><img class="logo" src="assets/loghi/gemini.svg" alt="Gemini"><p class="small">Gemini: in un Gem dedicato ai testi.</p></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="slide" data-title="Spunto: le chat di WhatsApp">
-  <div class="in dense">
-    <img class="logo-fuori" src="assets/loghi/whatsapp.svg" alt="">
-    <p class="eyebrow">04 Scrittura, uno spunto</p>
-    <h2>Il tuo stile vero è nelle chat.</h2>
-    <p class="lead">Una chat con un amico dà il tono diretto, una con un cliente quello formale. Insieme fanno una guida a due registri.</p>
-    <div class="passi">
-      <div class="passo">
-        <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="6" width="76" height="138" rx="14" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="30" y="22" width="60" height="12" rx="3" fill="#f5f5f7"/><circle cx="82" cy="28" r="1.8" fill="#1d1d1f"/><circle cx="82" cy="23" r="1.8" fill="#1d1d1f"/><circle cx="82" cy="33" r="1.8" fill="#1d1d1f"/><rect x="48" y="40" width="44" height="40" rx="6" fill="#fff" stroke="#d2d2d7" stroke-width="2"/><rect x="54" y="48" width="30" height="5" rx="2.5" fill="#d2d2d7"/><rect x="54" y="58" width="24" height="5" rx="2.5" fill="#d2d2d7"/><rect x="52" y="67" width="36" height="8" rx="4" fill="#0071e3"/><rect x="30" y="92" width="40" height="10" rx="5" fill="#e3f4ed"/><rect x="50" y="108" width="40" height="10" rx="5" fill="#f5f5f7"/></svg>
-        <h3>Esporta la chat</h3><p>Apri la chat, menu, Esporta chat.</p>
-      </div>
-      <div class="passo">
-        <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="6" width="76" height="138" rx="14" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="34" y="40" width="52" height="22" rx="6" fill="#0071e3"/><rect x="42" y="48" width="36" height="6" rx="3" fill="#fff"/><rect x="34" y="70" width="52" height="22" rx="6" fill="#fff" stroke="#d2d2d7" stroke-width="2"/><rect x="42" y="78" width="36" height="6" rx="3" fill="#d2d2d7"/><rect x="44" y="104" width="32" height="22" rx="3" fill="none" stroke="#1d1d1f" stroke-width="3"/><path d="M45 106l15 11 15-11" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/></svg>
-        <h3>Senza media</h3><p>Solo testo. Mandala a te stesso per email.</p>
-      </div>
-      <div class="passo">
-        <svg viewBox="0 0 120 150" aria-hidden="true"><path d="M36 26h36l14 14v70H36z" fill="#fff" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/><path d="M72 26v14h14" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/><text x="61" y="80" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#0071e3">.txt</text><path d="M61 118v18m-8-8l8 8 8-8" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <h3>Allegala all'AI</h3><p>Con il prompt della slide successiva.</p>
-      </div>
-    </div>
-  </div>
-  <div class="extra">
-    <h4>Il percorso esatto</h4>
-    <p>Android: apri la chat, tocca i tre puntini, Altro, Esporta chat, Senza media. iPhone: apri la chat, tocca il nome del contatto, Esporta chat, Senza media. I menu possono cambiare con gli aggiornamenti di WhatsApp.</p>
-    <h4>Privacy</h4>
-    <p>La chat contiene anche i messaggi dell'altra persona. Chiedi all'AI di analizzare solo i tuoi e di non riportare nomi, numeri o dati personali nella guida. Evita chat con dati sanitari, economici o legali.</p>
   </div>
 </section>
 
@@ -557,10 +528,114 @@ Mostrami i due testi e aspetta il mio OK prima di salvarli.</pre><button class="
   </div>
 </section>
 
-<!-- ============ 10 FILE E IMMAGINI ============ -->
+<!-- ============ 10 I DATI DEI CLIENTI ============ -->
+<section class="slide" data-title="Dove vanno i tuoi dati" data-steps="4">
+  <div class="in dense">
+    <p class="eyebrow">10 I dati dei clienti</p>
+    <h2>Dove vanno i tuoi dati.</h2>
+    <p class="lead ink stepcap"><span>Ogni file che carichi parte dal tuo computer e attraversa internet.</span><span>Sul filo viaggia tutto: nomi, telefoni, planimetrie, foto del sopralluogo.</span><span>Arriva nei computer giganti dei modelli chiusi, quasi tutti negli Stati Uniti.</span><span>Tre strade, dalla più comoda alla più chiusa.</span><span>Tre regole, qualunque strada scegli.</span></p>
+    <div class="mappa-wrap">
+      <svg class="schema mappa" viewBox="0 0 1000 420" role="img" aria-label="Mappa del mondo stilizzata. Dal tuo computer in Italia un filo attraversa l'oceano fino ai server negli Stati Uniti, dove stanno i modelli chiusi. Sul filo viaggiano nomi, telefoni, planimetrie e foto. Tre strade: abbonamento personale con i dati negli Stati Uniti, piano aziendale con i server in Europa, modello sul tuo computer senza che i dati partano.">
+        <g class="terra">
+          <path d="M60 70C120 40 260 40 330 70C360 90 340 130 300 150C280 170 270 200 250 230C230 250 200 240 190 215C170 190 120 170 90 140C60 120 40 90 60 70Z"/>
+          <path d="M262 252C292 246 322 270 316 300C306 340 286 380 270 400C260 370 250 320 252 290Z"/>
+          <path d="M470 80C500 60 560 60 580 80C590 100 570 120 560 140C540 160 510 165 490 150C475 135 460 110 470 80Z"/>
+          <path d="M486 178C526 168 582 176 602 200C616 240 592 290 562 330C546 350 532 340 522 310C506 270 484 230 486 178Z"/>
+          <path d="M596 60C686 40 826 46 906 70C946 90 936 130 896 150C866 170 836 190 806 200C776 214 746 200 726 180C696 170 656 160 626 150C606 130 590 100 596 60Z"/>
+        </g>
+        <g class="pc"><rect x="505" y="104" width="42" height="28" rx="4"/><path d="M497 138h58"/></g>
+        <text class="t2" x="526" y="176">Tu, in Italia</text>
+        <path class="traccia filo" data-step="1" pathLength="1" d="M505 118C440 30 300 30 232 104"/>
+        <g data-step="1"><rect class="pacco" x="306" y="14" width="78" height="30" rx="15"/><text class="t3 inv p" x="345" y="35">nome</text></g>
+        <g data-step="1"><rect class="pacco" x="392" y="14" width="98" height="30" rx="15"/><text class="t3 inv p" x="441" y="35">telefono</text></g>
+        <g data-step="1"><rect class="pacco" x="306" y="52" width="118" height="30" rx="15"/><text class="t3 inv p" x="365" y="73">planimetria</text></g>
+        <g data-step="1"><rect class="pacco" x="432" y="52" width="58" height="30" rx="15"/><text class="t3 inv p" x="461" y="73">foto</text></g>
+        <g data-step="2">
+          <rect class="srv" x="170" y="92" width="34" height="54" rx="4"/><rect class="srv" x="210" y="92" width="34" height="54" rx="4"/>
+          <path class="led" d="M178 104h18M178 116h18M178 128h18M218 104h18M218 116h18M218 128h18"/>
+        </g>
+        <text class="t2" x="207" y="176" data-step="2">Stati Uniti</text>
+        <text class="t3" x="207" y="198" data-step="2">modelli chiusi, nei computer</text>
+        <text class="t3" x="207" y="218" data-step="2">giganti in frigorifero</text>
+        <text class="t2" x="790" y="112" data-step="2">Cina</text>
+        <text class="t3" x="790" y="134" data-step="2">modelli aperti, da scaricare</text>
+        <g data-step="3">
+          <circle class="num" cx="40" cy="280" r="17"/><text class="t3 inv b" x="40" y="286">1</text>
+          <text class="t3 sx" x="66" y="276">Abbonamento personale</text><text class="t3 sx mute" x="66" y="298">i dati negli Stati Uniti</text>
+        </g>
+        <path class="traccia filo" data-step="3" pathLength="1" d="M547 112C590 90 600 70 590 52"/>
+        <g data-step="3"><rect class="srv eu" x="574" y="20" width="30" height="30" rx="4"/><text class="t3 inv b p" x="589" y="42">2</text></g>
+        <g data-step="3">
+          <circle class="num" cx="654" cy="250" r="17"/><text class="t3 inv b" x="654" y="256">2</text>
+          <text class="t3 sx" x="680" y="246">Piano aziendale</text><text class="t3 sx mute" x="680" y="268">server in Europa</text>
+          <circle class="num" cx="654" cy="318" r="17"/><text class="t3 inv b" x="654" y="324">3</text>
+          <text class="t3 sx" x="680" y="314">Modello sul tuo computer</text><text class="t3 sx mute" x="680" y="336">il dato non parte</text>
+          <circle class="anello-pc" cx="526" cy="122" r="34"/>
+          <circle class="num" cx="160" cy="84" r="15"/><text class="t3 inv b" x="160" y="91">1</text>
+          <circle class="num" cx="574" cy="152" r="15"/><text class="t3 inv b" x="574" y="159">3</text>
+        </g>
+      </svg>
+      <div class="panel regole" data-step="4">
+        <h3 class="mini">Tre regole</h3>
+        <ol class="rules sm">
+          <li>Avvisa il cliente che usi l'AI, in parole semplici.</li>
+          <li>Nel dubbio anonimizza: niente nomi, telefoni, indirizzi.</li>
+          <li>Nelle impostazioni spegni l'uso delle tue chat per addestrare il modello.</li>
+        </ol>
+        <p class="xs">Informazione generale, non parere legale.</p>
+      </div>
+    </div>
+  </div>
+  <div class="extra">
+    <h4>Cosa dice la legge</h4>
+    <ul>
+      <li>Legge 132/2025, articolo 13 (professioni intellettuali), in vigore dal 10 ottobre 2025. Comma 1: l'AI si usa solo per "attività strumentali e di supporto", con "prevalenza del lavoro intellettuale". Comma 2: le informazioni sui sistemi di AI che usi vanno date al cliente "con linguaggio chiaro, semplice ed esaustivo". Testo su <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132~art13">Normattiva</a>.</li>
+      <li>GDPR (regolamento europeo sulla protezione dei dati) e AI Act (regolamento UE 2024/1689 sull'intelligenza artificiale) sono due norme diverse: la prima riguarda i dati personali, la seconda i sistemi di AI.</li>
+      <li>Un server negli Stati Uniti non vuol dire per forza violare il GDPR: il trasferimento può essere lecito, per esempio con l'accordo tra Unione Europea e Stati Uniti o con clausole nel contratto del fornitore. Verifica dove finiscono i dati del piano che usi; nel dubbio, anonimizza.</li>
+      <li>Leggi anche i contratti con i committenti: alcuni vietano già di passare i dati del progetto a strumenti AI esterni (Chaos, <i>AI in architecture</i>, sezione "Data boundaries and client privacy", p. 11).</li>
+    </ul>
+    <p>Informazione generale, non parere legale. Per un caso concreto chiedi al tuo consulente privacy o all'Ordine.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Il modello sul tuo computer" data-steps="2">
+  <div class="in dense">
+    <p class="eyebrow">10 I dati dei clienti</p>
+    <h2>Il modello sul tuo computer.</h2>
+    <p class="lead ink stepcap"><span>Scarichi un modello aperto e lo fai girare con un programma gratuito: i dati non partono, funziona anche senza internet.</span><span>Quale modello dipende dalla memoria del tuo computer.</span><span>Il prezzo: è più lento e sbaglia più spesso dei modelli in cloud. Usalo per i dati che non devono uscire.</span></p>
+    <div class="locale">
+      <div class="prog">
+        <div class="panel sticker"><img class="logo" src="assets/loghi/ollama.svg" alt="Ollama"><h3>Ollama</h3><p class="small">Open source. Il più usato.</p></div>
+        <div class="panel sticker"><img class="logo" src="assets/loghi/lmstudio.svg" alt="LM Studio"><h3>LM Studio</h3><p class="small">Gratuito, non open source. Ha un'interfaccia a finestre.</p></div>
+        <p class="xs">Li può usare anche un agente, al posto dei modelli in cloud.</p>
+      </div>
+      <div class="memoria" data-step="1">
+        <div class="mrow"><b>16 GB</b><span class="barra" style="--gb:16"><i style="--m:8"></i></span>
+          <span class="mods"><span><img src="assets/loghi/qwen.svg" alt="">Qwen 3.5 9B <small>7 GB</small></span><span><img src="assets/loghi/gemma.svg" alt="">Gemma 4 12B <small>8 GB</small></span></span></div>
+        <div class="mrow"><b>32 GB</b><span class="barra" style="--gb:32"><i style="--m:20"></i></span>
+          <span class="mods"><span><img src="assets/loghi/openai.svg" alt="">gpt-oss 20B <small>14 GB</small></span><span><img src="assets/loghi/gemma.svg" alt="">Gemma 4 26B <small>19 GB</small></span><span><img src="assets/loghi/qwen.svg" alt="">Qwen 3.5 27B <small>20 GB</small></span></span></div>
+        <div class="mrow"><b>64 GB</b><span class="barra" style="--gb:64"><i style="--m:37"></i></span>
+          <span class="mods"><span><img src="assets/loghi/qwen.svg" alt="">Qwen 4 35B <small>37 GB</small></span><span><img src="assets/loghi/gemma.svg" alt="">Gemma 4 31B <small>20 GB</small></span></span></div>
+        <p class="xs">Memoria del computer e peso del modello da scaricare. B = miliardi di parametri: più sono, più il modello è capace e pesante.</p>
+      </div>
+    </div>
+  </div>
+  <div class="extra">
+    <h4>Da sapere</h4>
+    <ul>
+      <li>Ollama è open source (licenza MIT): <a href="https://ollama.com">ollama.com</a>, codice su <a href="https://github.com/ollama/ollama">GitHub</a>. LM Studio è gratuito anche per il lavoro, ma non è open source: <a href="https://lmstudio.ai/blog/free-for-work">lmstudio.ai</a>.</li>
+      <li>I pesi sono quelli della libreria di Ollama al 10 dicembre 2026 (<a href="https://ollama.com/library/qwen3.5">Qwen 3.5</a>, <a href="https://ollama.com/library/gemma4">Gemma 4</a>, <a href="https://ollama.com/library/gpt-oss">gpt-oss</a>, <a href="https://ollama.com/library/qwen4">Qwen 4</a>). Il modello deve stare in memoria con un buon margine: servono spazio anche per il sistema e per la conversazione. Sui Mac con chip Apple la memoria è unica e conta tutta.</li>
+      <li>Ollama si collega anche ad alcuni agenti, così l'agente lavora sul tuo computer con un modello locale: <a href="https://docs.ollama.com/integrations">docs.ollama.com/integrations</a>.</li>
+      <li>I modelli aperti più capaci, come quelli in testa alle classifiche, richiedono server da decine di migliaia di euro: sul portatile girano le versioni piccole.</li>
+    </ul>
+    <p>Modelli e pesi cambiano ogni mese: controlla la libreria prima di scaricare.</p>
+  </div>
+</section>
+
+<!-- ============ 11 FILE E IMMAGINI ============ -->
 <section class="slide" data-title="Prima di dargli una cartella" data-steps="1">
   <div class="in">
-    <p class="eyebrow">10 File e immagini</p>
+    <p class="eyebrow">11 File e immagini</p>
     <h2>Prima di dargli una cartella.</h2>
     <div class="cols2 wide-r mt">
       <ol class="rules">
@@ -569,6 +644,7 @@ Mostrami i due testi e aspetta il mio OK prima di salvarli.</pre><button class="
         <li>Le prime volte approva un passo alla volta.</li>
         <li>Niente cancellazioni: i dubbi vanno in "Da controllare".</li>
         <li>Comincia con 20 file, poi allarga.</li>
+        <li>Dati dei clienti solo se sai dove vanno.</li>
       </ol>
       <div class="panel" data-step="1" style="padding:max(14px,2cqw)">
         <h3 class="mini">Tre cartelle per cominciare</h3>
@@ -584,7 +660,7 @@ Mostrami i due testi e aspetta il mio OK prima di salvarli.</pre><button class="
 
 <section class="slide gray" data-title="La storia dell'immobile">
   <div class="in dense">
-    <p class="eyebrow">10 File e immagini</p>
+    <p class="eyebrow">11 File e immagini</p>
     <h2>Prima leggi, poi tocchi.</h2>
     <p class="lead">L'agente legge la pratica e ti racconta la storia dell'immobile. Non tocca niente.</p>
     <div class="io compact">
@@ -613,7 +689,7 @@ Per ogni riga indica il file da cui viene. Se un dato manca, scrivi "non trovato
 
 <section class="slide gray" data-title="Prompt per file e immagini">
   <div class="in dense">
-    <p class="eyebrow">10 File e immagini</p>
+    <p class="eyebrow">11 File e immagini</p>
     <h2>Scegli la tua cartella.</h2>
     <div class="tabs" data-tabs="cartelle"><button class="tab">Documenti</button><button class="tab">Immagini</button></div>
     <div data-tabpanel="cartelle"><div class="prompt"><span class="tag">Rinomina documenti</span><pre id="p-doc">Analizza tutti i file di questa cartella: PDF, scansioni, immagini, documenti Office, DWG.
@@ -640,10 +716,10 @@ Non cancellare e non modificare le immagini.</pre><button class="copy" data-copy
   </div>
 </section>
 
-<!-- ============ 11 BROWSER ============ -->
+<!-- ============ 12 BROWSER ============ -->
 <section class="slide" data-title="L'agente nel browser" data-steps="3">
   <div class="in dense">
-    <p class="eyebrow">11 Browser</p>
+    <p class="eyebrow">12 Browser</p>
     <h2>L'agente gira i siti al posto tuo.</h2>
     <div class="panel"><svg class="vis flow" id="flusso-browser" role="img" aria-label="Tu dai il brief, l'agente nel browser visita tre negozi, ottieni una tabella con prodotti, misure e prezzi"></svg></div>
     <p class="lead ink stepcap"><span class="loghi-riga"><img src="assets/loghi/openai.svg" alt=""> ChatGPT e <img src="assets/loghi/claude.svg" alt=""> Claude dentro <img src="assets/loghi/chrome.svg" alt=""> Chrome aprono le pagine, cliccano e copiano i dati.</span><span>Gli dai il brief: stanza, misure, budget, stile.</span><span>Visita i negozi e chiede il permesso per ogni sito nuovo.</span><span>Ti torna una tabella. Il carrello e l'acquisto restano a te.</span></p>
@@ -678,7 +754,7 @@ Non cancellare e non modificare le immagini.</pre><button class="copy" data-copy
 
 <section class="slide gray" data-title="Prompt lista d'arredo">
   <div class="in dense">
-    <p class="eyebrow">11 Browser</p>
+    <p class="eyebrow">12 Browser</p>
     <h2>Prova: la lista d'arredo per un cliente.</h2>
     <div class="prompt"><span class="tag">Lista d'arredo</span><pre id="p-arredo">Sto arredando un [STANZA] di [MQ] m² per un cliente. Budget totale: [BUDGET] €. Stile: [STILE].
 Cerca su [NEGOZIO 1], [NEGOZIO 2] e [NEGOZIO 3] e prepara una selezione: divano, poltrona, tavolino, tappeto, lampada da terra.
@@ -693,23 +769,211 @@ Non aggiungere niente al carrello, non fare login, non comprare.</pre><button cl
   </div>
 </section>
 
-<!-- ============ 12 BONUS ============ -->
-<section class="slide gray" data-title="Bonus: questionario cliente">
+<!-- ============ 13 LE MANI ============ -->
+<section class="slide dark filtro" data-title="Adesso gli servono le mani" data-steps="3">
+  <div class="in">
+    <p class="eyebrow">13 Le mani</p>
+    <h2>Ha la memoria. Adesso gli servono le mani.</h2>
+    <p class="lead">Tre pezzi trasformano un agente che ricorda in uno che lavora. Lo studio si completa.</p>
+    <svg class="schema pianta" viewBox="0 0 1000 380" role="img" aria-label="Pianta dello studio dell'agente. Al centro la scrivania con il fascicolo. A sinistra lo scaffale dei manuali, le Skills. A destra il controller collegato ai programmi, l'MCP. In alto le scrivanie dei collaboratori, i subagenti.">
+      <rect class="muro" x="20" y="10" width="960" height="360" rx="24"/>
+      <rect class="tavolo" x="400" y="160" width="200" height="96" rx="10"/>
+      <rect class="fasc" x="452" y="178" width="96" height="44" rx="4"/>
+      <text class="t3 inv b" x="500" y="205">fascicolo</text>
+      <circle class="sedia" cx="500" cy="276" r="14"/>
+      <text class="t2" x="500" y="318">La scrivania dell'agente</text>
+      <text class="t3" x="500" y="342">piccola: ogni sera si sgombera</text>
+      <g data-step="1">
+        <rect class="scaffale" x="56" y="46" width="76" height="288" rx="8"/>
+        <rect class="dorso" x="66" y="58" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="92" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="126" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="160" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="194" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="228" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="262" width="56" height="26" rx="3"/><rect class="dorso" x="66" y="296" width="56" height="26" rx="3"/>
+      </g>
+      <path class="traccia filo" data-step="1" pathLength="1" d="M132 208H400"/>
+      <text class="t2 sx" x="152" y="186" data-step="1">Manuali</text>
+      <text class="t3 sx" x="152" y="240" data-step="1">Skills</text>
+      <path class="traccia filo" data-step="2" pathLength="1" d="M600 208H690"/>
+      <g data-step="2">
+        <path class="pad" d="M722 176H838C854 176 866 186 869 200L880 246C884 262 866 272 854 260L832 240H728L706 260C694 272 676 262 680 246L691 200C694 186 706 176 722 176Z"/>
+        <path class="croce" d="M714 205h18M723 196v18"/><circle class="tasto" cx="846" cy="198" r="5"/><circle class="tasto" cx="858" cy="210" r="5"/><circle class="tasto" cx="834" cy="210" r="5"/><circle class="tasto" cx="846" cy="222" r="5"/>
+        <image href="assets/loghi/blender.svg" x="916" y="58" width="36" height="36"/>
+        <image href="assets/loghi/gmail.svg" x="916" y="190" width="36" height="36"/>
+        <image href="assets/loghi/sketchup.svg" x="916" y="300" width="36" height="36"/>
+      </g>
+      <path class="traccia filo" data-step="2" pathLength="1" d="M860 190C890 160 890 90 912 78"/>
+      <path class="traccia filo" data-step="2" pathLength="1" d="M880 214H912"/>
+      <path class="traccia filo" data-step="2" pathLength="1" d="M866 250C892 280 890 310 912 318"/>
+      <text class="t2" x="782" y="298" data-step="2">Controller</text>
+      <text class="t3" x="782" y="322" data-step="2">MCP</text>
+      <g data-step="3">
+        <rect class="tavolo" x="296" y="36" width="104" height="54" rx="8"/><rect class="tavolo" x="448" y="36" width="104" height="54" rx="8"/><rect class="tavolo" x="600" y="36" width="104" height="54" rx="8"/>
+      </g>
+      <path class="traccia filo tratt" data-step="3" pathLength="1" d="M470 160C450 130 360 120 348 90"/>
+      <path class="traccia filo tratt" data-step="3" pathLength="1" d="M500 160V90"/>
+      <path class="traccia filo tratt" data-step="3" pathLength="1" d="M530 160C550 130 640 120 652 90"/>
+      <text class="t2 sx" x="724" y="60" data-step="3">Collaboratori</text>
+      <text class="t3 sx" x="724" y="84" data-step="3">subagenti</text>
+    </svg>
+  </div>
+</section>
+
+<section class="slide" data-title="Manuali (Skills)" data-steps="3">
   <div class="in dense">
-    <p class="eyebrow">12 Bonus</p>
-    <h2>Il questionario cliente diventa una app.</h2>
-    <p class="lead">Il reverse prompting girato verso i clienti: una pagina fa le domande e alla fine ti manda il brief. La usi anche al primo incontro, sul tablet.</p>
-    <div class="prompt"><span class="tag">Mini app</span><pre id="p-app">Crea una semplice web app di una sola pagina: un questionario per i nuovi clienti di uno studio di architettura che vogliono [TIPO DI LAVORO].
-Una domanda alla volta, con una barra di avanzamento: fascia di budget, tempi, ambienti, stile, vincoli, chi decide.
-Alla fine mostra un brief ordinato con tre pulsanti: "Copia", "Invia su WhatsApp" al numero [IL TUO NUMERO] e "Invia per email" a [LA TUA EMAIL].
-Deve funzionare bene sul telefono, in italiano semplice, senza login.
-Non salvare le risposte su nessun server e non chiedere codice fiscale o documenti.</pre><button class="copy" data-copy-from="p-app">Copia</button></div>
-    <p class="small loghi-riga">Si costruisce in <img src="assets/loghi/claude.svg" alt=""> Claude o con Canvas di <img src="assets/loghi/openai.svg" alt=""> ChatGPT. Piano B: fatti scrivere le domande e mettile in un <img src="assets/loghi/forms.svg" alt=""> Modulo Google.</p>
+    <p class="eyebrow">13 Le mani <span class="en">Skills</span></p>
+    <h2>Un manuale per ogni lavoro che ripeti.</h2>
+    <p class="lead ink stepcap"><span>Sullo scaffale l'agente legge solo i dorsi: il nome e quando usarlo. Costa pochissimo spazio.</span><span>Arriva un compito: tira fuori la cartella giusta.</span><span>Dentro ci sono passi, modelli e controlli. Li scrivi una volta, valgono sempre.</span><span>Se il dorso è vago, la cartella resta sullo scaffale.</span></p>
+    <svg class="schema" viewBox="0 0 1000 400" role="img" aria-label="Uno scaffale con cartelle di procedura: relazione di sopralluogo, computo metrico, rinomina file, email al cliente. Arriva il compito: prepara la relazione del sopralluogo di ieri. La cartella giusta si apre e mostra passi, modello e controlli. Una cartella con il dorso vago, Varie, non viene mai scelta.">
+      <rect class="scaffale chiaro" x="20" y="16" width="344" height="372" rx="14"/>
+      <g class="cartella"><rect x="40" y="34" width="304" height="58" rx="8"/><rect class="sp" x="40" y="34" width="12" height="58" rx="4"/><text class="t2 sx" x="68" y="60">Relazione di sopralluogo</text><text class="t3 sx" x="68" y="82">quando prepari un verbale di visita</text></g>
+      <g class="cartella"><rect x="40" y="104" width="304" height="58" rx="8"/><rect class="sp" x="40" y="104" width="12" height="58" rx="4"/><text class="t2 sx" x="68" y="130">Computo metrico</text><text class="t3 sx" x="68" y="152">quando stimi quantità e costi</text></g>
+      <g class="cartella"><rect x="40" y="174" width="304" height="58" rx="8"/><rect class="sp" x="40" y="174" width="12" height="58" rx="4"/><text class="t2 sx" x="68" y="200">Rinomina file</text><text class="t3 sx" x="68" y="222">quando riordini una cartella</text></g>
+      <g class="cartella"><rect x="40" y="244" width="304" height="58" rx="8"/><rect class="sp" x="40" y="244" width="12" height="58" rx="4"/><text class="t2 sx" x="68" y="270">Email al cliente</text><text class="t3 sx" x="68" y="292">quando scrivi a un committente</text></g>
+      <g data-step="3"><g class="cartella vaga"><rect x="40" y="314" width="304" height="58" rx="8"/><text class="t2 sx" x="68" y="340">Varie</text><text class="t3 sx" x="68" y="362">cose utili</text></g><text class="t1 ko" x="318" y="356">?</text></g>
+      <g data-step="1"><rect class="compito" x="420" y="16" width="560" height="56" rx="28"/><text class="t2 inv" x="700" y="51">"Prepara la relazione del sopralluogo di ieri."</text><rect class="scelta" x="34" y="28" width="316" height="70" rx="11"/></g>
+      <path class="traccia filo" data-step="2" pathLength="1" d="M350 63C392 63 396 150 440 150"/>
+      <g data-step="2">
+        <rect class="manuale" x="440" y="96" width="540" height="292" rx="14"/>
+        <text class="t2 sx" x="466" y="134">Relazione di sopralluogo</text><text class="mono dx" x="956" y="134">SKILL.md</text>
+        <path class="riga" d="M466 150H954"/>
+        <text class="mini sx" x="466" y="182">PASSI</text>
+        <text class="t3 sx ink" x="466" y="212">1  leggi foto e appunti</text><text class="t3 sx ink" x="466" y="240">2  compila il modello</text><text class="t3 sx ink" x="466" y="268">3  segna i dubbi</text>
+        <text class="mini sx" x="680" y="182">MODELLO</text>
+        <path class="doc" d="M684 200h46l14 14v76h-60z"/><path class="riga" d="M694 232h40M694 248h40M694 264h28"/><text class="t3 sx ink" x="756" y="250">verbale.docx</text>
+        <text class="mini sx" x="680" y="330">CONTROLLI</text>
+        <text class="t3 sx ink" x="680" y="360">date, misure, nomi dei file</text>
+        <text class="mini sx" x="466" y="330">ALLEGATI</text>
+        <text class="t3 sx ink" x="466" y="360">esempi, logo, script</text>
+      </g>
+    </svg>
+    <p class="small loghi-riga">Formato aperto SKILL.md: lo leggono <img src="assets/loghi/claudecode.svg" alt=""> Claude Code, <img src="assets/loghi/codex.svg" alt=""> Codex, <img src="assets/loghi/antigravity.svg" alt=""> Antigravity e <img src="assets/loghi/opencode.svg" alt=""> OpenCode.</p>
+  </div>
+  <div class="extra">
+    <h4>Come funziona</h4>
+    <p>Una Skill è una cartella con un file SKILL.md: in cima nome e descrizione, sotto le istruzioni, accanto eventuali modelli, esempi e script. All'avvio l'agente legge solo nomi e descrizioni; il resto lo apre quando il compito lo richiede. Per questo puoi averne tante senza riempire la scrivania. La descrizione è la parte più importante: deve dire quando usarla, con le parole che useresti chiedendo quel lavoro.</p>
+    <p>Differenza con il fascicolo: il "Chi sei" dice chi sei e vale sempre; una Skill dice come si fa una cosa e si apre solo quando serve.</p>
+    <p>Lo standard è aperto (<a href="https://agentskills.io">agentskills.io</a>): la stessa Skill funziona in agenti diversi, ma tra un agente e l'altro sono garantiti solo i campi di base. Documentazione: <a href="https://code.claude.com/docs/en/skills">Claude Code</a>, <a href="https://learn.chatgpt.com/docs/build-skills">Codex</a>, <a href="https://antigravity.google/docs/skills">Antigravity</a>, <a href="https://opencode.ai/docs/skills/">OpenCode</a>. Verificato il 10 dicembre 2026.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Il controller (MCP)" data-steps="3">
+  <div class="in dense">
+    <p class="eyebrow">13 Le mani <span class="en">MCP</span></p>
+    <h2>Il controller degli altri programmi.</h2>
+    <p class="lead ink stepcap"><span>L'agente tiene in mano il controller. Il gioco è il programma da comandare.</span><span>Ogni programma ha il suo controller: Blender, SketchUp, la posta.</span><span>Tasti e levette sono i comandi che quel programma offre. Se un tasto non c'è, l'agente non può farlo.</span><span>Alcuni controller li fa chi produce il programma, altri li costruisci tu con l'agente. Lo stesso controller va su qualsiasi agente.</span></p>
+    <svg class="schema" viewBox="0 0 1000 410" role="img" aria-label="L'agente tiene un controller da videogioco, l'MCP. Il controller è collegato a tre programmi: Blender per i modelli 3D, SketchUp per i progetti, Gmail per la posta. I tasti sono i comandi che ogni programma offre. Alcuni controller sono già pronti, altri li costruisci tu con l'agente.">
+      <circle class="agente" cx="96" cy="200" r="54"/><text class="t2" x="96" y="207">Agente</text>
+      <path class="filo fisso" d="M150 200H222"/>
+      <path class="pad grande" d="M290 140H510C540 140 560 160 565 185L585 275C592 305 560 322 538 300L500 262H300L262 300C240 322 208 305 215 275L235 185C240 160 260 140 290 140Z"/>
+      <path class="croce grande" d="M278 196h44M300 174v44"/>
+      <circle class="tasto" cx="500" cy="172" r="12"/><circle class="tasto" cx="524" cy="196" r="12"/><circle class="tasto" cx="476" cy="196" r="12"/><circle class="tasto" cx="500" cy="220" r="12"/>
+      <circle class="levetta" cx="355" cy="246" r="20"/><circle class="levetta" cx="445" cy="246" r="20"/>
+      <text class="t3" x="400" y="128">MCP</text>
+      <path class="traccia filo" data-step="1" pathLength="1" d="M560 176C640 176 660 82 728 82"/>
+      <path class="traccia filo" data-step="1" pathLength="1" d="M580 214C650 214 670 202 728 202"/>
+      <path class="traccia filo" data-step="1" pathLength="1" d="M578 256C650 256 660 322 728 322"/>
+      <g data-step="1">
+        <rect class="schermo" x="728" y="36" width="262" height="92" rx="12"/><image href="assets/loghi/blender.svg" x="748" y="58" width="48" height="48"/><text class="t2 sx" x="812" y="76">Blender</text>
+        <rect class="schermo" x="728" y="156" width="262" height="92" rx="12"/><image href="assets/loghi/sketchup.svg" x="748" y="178" width="48" height="48"/><text class="t2 sx" x="812" y="196">SketchUp</text>
+        <rect class="schermo" x="728" y="276" width="262" height="92" rx="12"/><image href="assets/loghi/gmail.svg" x="748" y="298" width="48" height="48"/><text class="t2 sx" x="812" y="316">Gmail</text>
+      </g>
+      <text class="mono sx" x="812" y="104" data-step="2">crea, sposta</text>
+      <text class="mono sx" x="812" y="224" data-step="2">disegna, misura</text>
+      <text class="mono sx" x="812" y="344" data-step="2">leggi, bozze</text>
+      <g data-step="3"><rect class="pill piena" x="230" y="338" width="160" height="36" rx="18"/><text class="t3 inv b" x="310" y="362">già pronto</text></g>
+      <g data-step="3"><rect class="pill" x="410" y="338" width="170" height="36" rx="18"/><text class="t3 b blu" x="495" y="362">lo costruisci tu</text></g>
+      <text class="t3" x="405" y="400" data-step="3">funziona con qualsiasi agente</text>
+    </svg>
+    <p class="small">Ogni controller collegato occupa un po' di scrivania. Se passa da internet, i dati arrivano anche a quel servizio.</p>
+  </div>
+  <div class="extra">
+    <h4>Come funziona</h4>
+    <p>MCP (Model Context Protocol) è un modo standard per collegare un agente a un programma o a un servizio. Il collegamento, detto server MCP, dice all'agente quali comandi ha a disposizione: cercare un file su Drive, leggere la posta, creare un oggetto in Blender. L'elenco dei comandi resta sempre sulla scrivania dell'agente, anche quando non li usa: per questo conviene collegare solo ciò che serve.</p>
+    <p>Cosa può fare dipende da due cose: i comandi che il collegamento offre e i permessi che dai all'agente. Leggere è diverso da scrivere: le prime volte chiedi che si fermi prima di ogni modifica. Un collegamento che gira su internet manda i tuoi dati anche a chi lo gestisce: installa solo quelli di fonti affidabili.</p>
+    <p>Le app di chat li chiamano connettori: è lo stesso principio che hai visto con Gmail nella sezione 05. Documentazione: <a href="https://modelcontextprotocol.io">modelcontextprotocol.io</a>, <a href="https://code.claude.com/docs/en/mcp">Claude Code</a>, <a href="https://developers.openai.com/codex/mcp">Codex</a>, <a href="https://antigravity.google/docs/mcp">Antigravity</a>, <a href="https://opencode.ai/docs/mcp-servers/">OpenCode</a>. Verificato il 10 dicembre 2026.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Collaboratori (subagenti)" data-steps="4">
+  <div class="in dense">
+    <p class="eyebrow">13 Le mani <span class="en">Subagenti</span></p>
+    <h2>Collaboratori, ognuno alla sua scrivania.</h2>
+    <p class="lead ink stepcap"><span>Un lavoro lungo: confrontare tre bandi da 80 pagine.</span><span>L'agente manda tre collaboratori, ognuno con un incarico scritto.</span><span>Lavorano in parallelo su scrivanie pulite: non vedono il fascicolo né la vostra conversazione.</span><span>Torna un foglio ciascuno. La scrivania principale resta libera per ragionare.</span><span>Quattro cose da sapere prima di usarli.</span></p>
+    <div class="collab">
+      <svg class="schema" viewBox="0 0 660 400" role="img" aria-label="L'agente principale ha sulla scrivania il fascicolo e tre bandi lunghi. Manda tre collaboratori, ognuno alla sua scrivania con un incarico: leggere un bando. Lavorano in parallelo e tornano con un foglio ciascuno.">
+        <rect class="tavolo" x="16" y="140" width="220" height="120" rx="10"/>
+        <rect class="fasc" x="28" y="158" width="92" height="42" rx="4"/><text class="t3 inv b" x="74" y="185">fascicolo</text>
+        <g class="pila"><rect x="132" y="150" width="84" height="22" rx="3"/><rect x="132" y="176" width="84" height="22" rx="3"/><rect x="132" y="202" width="84" height="22" rx="3"/></g>
+        <text class="t3 sx" x="132" y="246">3 bandi</text>
+        <text class="t2" x="126" y="292">Agente principale</text>
+        <path class="traccia filo" data-step="1" pathLength="1" d="M236 180C300 180 330 70 410 70"/>
+        <path class="traccia filo" data-step="1" pathLength="1" d="M236 200H410"/>
+        <path class="traccia filo" data-step="1" pathLength="1" d="M236 220C300 220 330 330 410 330"/>
+        <g data-step="1">
+          <rect class="tavolo vuoto" x="410" y="22" width="236" height="96" rx="10"/><text class="t2 sx" x="428" y="54">Collaboratore 1</text><text class="t3 sx" x="428" y="80">incarico: bando A</text>
+          <rect class="tavolo vuoto" x="410" y="152" width="236" height="96" rx="10"/><text class="t2 sx" x="428" y="184">Collaboratore 2</text><text class="t3 sx" x="428" y="210">incarico: bando B</text>
+          <rect class="tavolo vuoto" x="410" y="282" width="236" height="96" rx="10"/><text class="t2 sx" x="428" y="314">Collaboratore 3</text><text class="t3 sx" x="428" y="340">incarico: bando C</text>
+        </g>
+        <g data-step="2"><rect class="foglio pieno" x="604" y="78" width="30" height="28" rx="3"/><rect class="foglio pieno" x="604" y="208" width="30" height="28" rx="3"/><rect class="foglio pieno" x="604" y="338" width="30" height="28" rx="3"/></g>
+        <text class="t3 sx blu b" x="428" y="104" data-step="2">al lavoro, in parallelo</text>
+        <text class="t3 sx blu b" x="428" y="234" data-step="2">al lavoro, in parallelo</text>
+        <text class="t3 sx blu b" x="428" y="364" data-step="2">al lavoro, in parallelo</text>
+        <g data-step="3">
+          <rect class="foglio" x="40" y="214" width="22" height="28" rx="3"/><rect class="foglio" x="66" y="214" width="22" height="28" rx="3"/><rect class="foglio" x="92" y="214" width="22" height="28" rx="3"/>
+        </g>
+        <text class="t3 b blu" x="126" y="318" data-step="3">3 fogli, con le fonti</text>
+      </svg>
+      <div class="panel" data-step="4">
+        <h3 class="mini">Da sapere</h3>
+        <ul class="punti">
+          <li><b>Bene</b> per leggere e cercare in parallelo.</li>
+          <li><b>Male</b> se due scrivono sugli stessi file: si pestano i piedi.</li>
+          <li><b>Costano</b>: ognuno consuma quota come una sessione in più.</li>
+          <li><b>Controlla</b>: chiedi che ogni foglio citi il file da cui prende i dati.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="small">Ci sono in Claude Code, Codex, Antigravity e OpenCode. Alcuni li usano da soli, ad altri va chiesto nel prompt.</p>
+  </div>
+  <div class="extra">
+    <h4>Come funziona</h4>
+    <p>Un subagente è una copia dell'agente che parte con il contesto vuoto: riceve solo l'incarico che gli scrive l'agente principale, lavora per conto suo e restituisce un riassunto. Il vantaggio è doppio: più lavori insieme, e la conversazione principale non si riempie di pagine lette. Il limite: il collaboratore non sa niente di te e del progetto oltre all'incarico, e il riassunto può perdere dettagli. Per questo l'incarico deve essere preciso e il risultato deve indicare le fonti.</p>
+    <p>Lo hai già visto nel prompt delle immagini: "se puoi, usa dei sub-agenti per lavorare in parallelo". Documentazione: <a href="https://code.claude.com/docs/en/sub-agents">Claude Code</a>, <a href="https://learn.chatgpt.com/docs/agent-configuration/subagents">Codex</a>, <a href="https://antigravity.google/docs/subagents">Antigravity</a>, <a href="https://opencode.ai/docs/agents/">OpenCode</a>. Verificato il 10 dicembre 2026.</p>
+  </div>
+</section>
+
+<section class="slide" data-title="Quale ti serve" data-steps="4">
+  <div class="in dense">
+    <p class="eyebrow">13 Le mani</p>
+    <h2>Quale ti serve?</h2>
+    <div class="scelta3">
+      <div class="sc"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="12" y="6" width="36" height="48" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M20 16h20M20 26h20M20 36h20M20 46h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><p class="dom">Lo rifai spesso, sempre uguale?</p><p class="ris">Manuale <span>Skill</span></p></div>
+      <div class="sc"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M17 18h26c5 0 8 3 9 7l4 16c1 6-5 9-9 5l-6-6H19l-6 6c-4 4-10 1-9-5l4-16c1-4 4-7 9-7z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M14 29h10M19 24v10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="27" r="2.6" fill="currentColor"/><circle cx="47" cy="32" r="2.6" fill="currentColor"/></svg><p class="dom">I dati stanno in un altro programma?</p><p class="ris">Controller <span>MCP</span></p></div>
+      <div class="sc"><svg viewBox="0 0 60 60" aria-hidden="true"><rect x="20" y="36" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="4" y="8" width="16" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="22" y="8" width="16" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="40" y="8" width="16" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 36V21M27 36L12 21M33 36L48 21" stroke="currentColor" stroke-width="2.4" stroke-dasharray="3 3"/></svg><p class="dom">È lungo e si divide in parti?</p><p class="ris">Collaboratori <span>subagenti</span></p></div>
+    </div>
+    <div class="ripasso" data-step="1">
+      <h3 class="mini">Un minuto, da solo: scrivi la risposta prima che compaia</h3>
+      <div class="casi">
+        <p>Ogni mese prepari la stessa relazione di avanzamento lavori. <b data-step="2">Manuale</b></p>
+        <p>Vuoi che l'agente legga gli appuntamenti dal tuo calendario. <b data-step="3">Controller</b></p>
+        <p>Devi confrontare cinque capitolati da 80 pagine. <b data-step="4">Collaboratori</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide gray" data-title="Prompt: salva il manuale">
+  <div class="in dense">
+    <p class="eyebrow">13 Le mani</p>
+    <h2>Prova: trasforma un prompt in un manuale.</h2>
+    <p class="lead">Apri l'agente nella cartella dove hai rinominato i file. Tre minuti, da solo.</p>
+    <div class="prompt"><span class="tag">Salva come Skill</span><pre id="p-skill">Trasforma in una Skill il lavoro di rinomina che abbiamo fatto su questa cartella.
+Nome: rinomina-documenti. Nella descrizione scrivi in una frase quando va usata, con le parole che userei per chiederla.
+Dentro metti: lo schema dei nomi, i passi, i controlli (piano in tabella, mio OK, niente cancellazioni, file modifiche.md).
+Salvala dove la trovi in ogni progetto e dimmi il percorso.
+Mostrami il testo e aspetta il mio OK prima di salvarla.</pre><button class="copy" data-copy-from="p-skill">Copia</button></div>
+    <p class="small">Poi apri una sessione nuova in un'altra cartella e scrivi solo: "Riordina i documenti di questa cartella." Guarda se tira fuori il manuale.</p>
   </div>
   <div class="extra">
     <h4>Come usarlo</h4>
-    <p>[TIPO DI LAVORO]: per esempio "ristrutturare un appartamento". [IL TUO NUMERO]: il numero WhatsApp con il prefisso internazionale, senza + e senza spazi (per esempio 39 seguito dal numero). [LA TUA EMAIL]: l'indirizzo dove vuoi ricevere il brief. I pulsanti aprono WhatsApp o la posta del cliente con il testo già scritto: nessun dato resta online.</p>
-    <p>Prova l'app sul tuo telefono prima di mandarla a un cliente. Per condividerla, Claude e ChatGPT permettono di pubblicare il risultato con un link.</p>
+    <p>Se non hai ancora rinominato nessuna cartella, parti dal prompt "Rinomina documenti" della sezione 11 e incollalo dopo la prima riga. Puoi trasformare in una Skill qualsiasi prompt di questa dispensa che usi spesso: verbale, stile, bandi. Una Skill è testo: aprila e correggila quando vuoi.</p>
   </div>
 </section>
 
@@ -735,6 +999,55 @@ Non salvare le risposte su nessun server e non chiedere codice fiscale o documen
     <img class="qr" src="assets/qr.png" alt="Codice QR del deck">
     <p class="url">jonathanlivingston86.github.io/productivity-workshop</p>
     <p class="small">Andrea Lucarelli<br>ai.andrealucarelli.com</p>
+  </div>
+</section>
+
+<!-- ============ EXTRA, SOLO DISPENSA ============ -->
+<section class="slide" data-title="Spunto: le chat di WhatsApp">
+  <div class="in dense">
+    <img class="logo-fuori" src="assets/loghi/whatsapp.svg" alt="">
+    <p class="eyebrow">Extra: uno spunto per la 04 Scrittura</p>
+    <h2>Il tuo stile vero è nelle chat.</h2>
+    <p class="lead">Una chat con un amico dà il tono diretto, una con un cliente quello formale. Insieme fanno una guida a due registri.</p>
+    <div class="passi">
+      <div class="passo">
+        <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="6" width="76" height="138" rx="14" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="30" y="22" width="60" height="12" rx="3" fill="#f5f5f7"/><circle cx="82" cy="28" r="1.8" fill="#1d1d1f"/><circle cx="82" cy="23" r="1.8" fill="#1d1d1f"/><circle cx="82" cy="33" r="1.8" fill="#1d1d1f"/><rect x="48" y="40" width="44" height="40" rx="6" fill="#fff" stroke="#d2d2d7" stroke-width="2"/><rect x="54" y="48" width="30" height="5" rx="2.5" fill="#d2d2d7"/><rect x="54" y="58" width="24" height="5" rx="2.5" fill="#d2d2d7"/><rect x="52" y="67" width="36" height="8" rx="4" fill="#0071e3"/><rect x="30" y="92" width="40" height="10" rx="5" fill="#e3f4ed"/><rect x="50" y="108" width="40" height="10" rx="5" fill="#f5f5f7"/></svg>
+        <h3>Esporta la chat</h3><p>Apri la chat, menu, Esporta chat.</p>
+      </div>
+      <div class="passo">
+        <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="22" y="6" width="76" height="138" rx="14" fill="#fff" stroke="#1d1d1f" stroke-width="3"/><rect x="34" y="40" width="52" height="22" rx="6" fill="#0071e3"/><rect x="42" y="48" width="36" height="6" rx="3" fill="#fff"/><rect x="34" y="70" width="52" height="22" rx="6" fill="#fff" stroke="#d2d2d7" stroke-width="2"/><rect x="42" y="78" width="36" height="6" rx="3" fill="#d2d2d7"/><rect x="44" y="104" width="32" height="22" rx="3" fill="none" stroke="#1d1d1f" stroke-width="3"/><path d="M45 106l15 11 15-11" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3>Senza media</h3><p>Solo testo. Mandala a te stesso per email.</p>
+      </div>
+      <div class="passo">
+        <svg viewBox="0 0 120 150" aria-hidden="true"><path d="M36 26h36l14 14v70H36z" fill="#fff" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/><path d="M72 26v14h14" fill="none" stroke="#1d1d1f" stroke-width="3" stroke-linejoin="round"/><text x="61" y="80" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" fill="#0071e3">.txt</text><path d="M61 118v18m-8-8l8 8 8-8" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Allegala all'AI</h3><p>Con il prompt di stile della sezione 04.</p>
+      </div>
+    </div>
+  </div>
+  <div class="extra">
+    <h4>Il percorso esatto</h4>
+    <p>Android: apri la chat, tocca i tre puntini, Altro, Esporta chat, Senza media. iPhone: apri la chat, tocca il nome del contatto, Esporta chat, Senza media. I menu possono cambiare con gli aggiornamenti di WhatsApp.</p>
+    <h4>Privacy</h4>
+    <p>La chat contiene anche i messaggi dell'altra persona. Chiedi all'AI di analizzare solo i tuoi e di non riportare nomi, numeri o dati personali nella guida. Evita chat con dati sanitari, economici o legali.</p>
+  </div>
+</section>
+
+<section class="slide gray" data-title="Bonus: questionario cliente">
+  <div class="in dense">
+    <p class="eyebrow">Extra</p>
+    <h2>Il questionario cliente diventa una app.</h2>
+    <p class="lead">Il reverse prompting girato verso i clienti: una pagina fa le domande e alla fine ti manda il brief. La usi anche al primo incontro, sul tablet.</p>
+    <div class="prompt"><span class="tag">Mini app</span><pre id="p-app">Crea una semplice web app di una sola pagina: un questionario per i nuovi clienti di uno studio di architettura che vogliono [TIPO DI LAVORO].
+Una domanda alla volta, con una barra di avanzamento: fascia di budget, tempi, ambienti, stile, vincoli, chi decide.
+Alla fine mostra un brief ordinato con tre pulsanti: "Copia", "Invia su WhatsApp" al numero [IL TUO NUMERO] e "Invia per email" a [LA TUA EMAIL].
+Deve funzionare bene sul telefono, in italiano semplice, senza login.
+Non salvare le risposte su nessun server e non chiedere codice fiscale o documenti.</pre><button class="copy" data-copy-from="p-app">Copia</button></div>
+    <p class="small loghi-riga">Si costruisce in <img src="assets/loghi/claude.svg" alt=""> Claude o con Canvas di <img src="assets/loghi/openai.svg" alt=""> ChatGPT. Piano B: fatti scrivere le domande e mettile in un <img src="assets/loghi/forms.svg" alt=""> Modulo Google.</p>
+  </div>
+  <div class="extra">
+    <h4>Come usarlo</h4>
+    <p>[TIPO DI LAVORO]: per esempio "ristrutturare un appartamento". [IL TUO NUMERO]: il numero WhatsApp con il prefisso internazionale, senza + e senza spazi (per esempio 39 seguito dal numero). [LA TUA EMAIL]: l'indirizzo dove vuoi ricevere il brief. I pulsanti aprono WhatsApp o la posta del cliente con il testo già scritto: nessun dato resta online.</p>
+    <p>Prova l'app sul tuo telefono prima di mandarla a un cliente. Per condividerla, Claude e ChatGPT permettono di pubblicare il risultato con un link.</p>
   </div>
 </section>
 
